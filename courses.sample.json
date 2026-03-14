@@ -1,0 +1,38 @@
+{
+  "courses": [
+    {
+      "name": "MLF",
+      "aliases": [
+        "mlf",
+        "machine learning foundations",
+        "diploma level : machine learning foundations"
+      ]
+    },
+    {
+      "name": "MLT",
+      "aliases": [
+        "mlt",
+        "machine learning techniques",
+        "diploma level : machine learning techniques"
+      ]
+    },
+    {
+      "name": "JAVA",
+      "aliases": [
+        "java",
+        "programming concepts using java",
+        "diploma level : programming concepts using java"
+      ]
+    },
+    {
+      "name": "APPDEV2",
+      "aliases": [
+        "appdev2",
+        "app dev 2",
+        "application development 2",
+        "modern application development 2",
+        "modern app development 2"
+      ]
+    }
+  ]
+}
